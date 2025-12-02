@@ -1,0 +1,13 @@
+Cpp-Tetris/
+*.aps
+*.bin
+
+*.sln
+.vs/
+*.vcxproj
+*.vcxproj.user
+*.vcxproj.filters
+*.vcxproj.*.user
+*.vcxproj.shared
+
+x64*/
